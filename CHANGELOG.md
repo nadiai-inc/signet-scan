@@ -2,11 +2,17 @@
 
 Every release of the scan, newest first. Each is an immutable tag. `v1` is the one tag that moves: it names the newest release that asks nothing new of a repository that calls it.
 
+## v1.0.2 (2026-12-17)
+
+Corrects the changelog entry of v1.0.1. In scan.yml only the release name it carries and prints changed; every step and every pin is the same.
+
+Runs signet-cbom 0.1.1. SHA-256 of `.github/workflows/scan.yml`: `02295be03b07bee590651bcd9c672cb3227dc88ab296486744c0b45fc87cf697`.
+
 ## v1.0.1 (2026-12-17)
 
-README wording only: where to find the finished line for a fixed version. The scan itself is unchanged, byte for byte.
+README wording only: where to find the finished line for a fixed version. In scan.yml only the release name it carries and prints changed; every step and every pin is the same. As first published under this tag, this entry gave the SHA-256 of v1.0.0 and said the file was unchanged byte for byte; both were wrong and v1.0.2 corrects them. v1 never pointed at this release.
 
-Runs signet-cbom 0.1.1. SHA-256 of `.github/workflows/scan.yml`: `cd26d8a88a41adeb16167f3be78b2047c091e68dd41e63495fe00392faaacb83`.
+Runs signet-cbom 0.1.1. SHA-256 of `.github/workflows/scan.yml`: `62da942432688378d9d2cd692f892b751c9278375ee43b24a8ff053b04c7a180`.
 
 ## v1.0.0 (2026-12-17)
 
