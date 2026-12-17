@@ -66,7 +66,7 @@ You choose one of two ways in Signet.
 
 **Fixed version.** Your file calls `...scan.yml@<full commit SHA> # v1.0.0`. Nothing changes until you change that one line. Signet shows "Update available" with the new line when a newer release exists.
 
-To pin to a commit yourself, take the commit of a release tag from the [tags of this repository](../../tags) and put the full 40-character SHA after the `@`.
+To pin to a commit yourself, take the commit of a release tag from the [tags of this repository](../../tags) and put the full 40-character SHA after the `@`. Signet also shows the finished line for the newest release when you choose "Fixed version" there.
 
 ### What `v1` may and may not change
 
