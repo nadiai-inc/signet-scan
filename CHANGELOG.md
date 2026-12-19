@@ -2,6 +2,12 @@
 
 Every release of the scan, newest first. Each is an immutable tag. `v1` is the one tag that moves: it names the newest release that asks nothing new of a repository that calls it.
 
+## v1.0.3 (2026-12-18)
+
+Runs signet-cbom 0.1.2. A setting with a default written in the code (for example process.env.KEY_ALG || 'ed25519', or os.environ.get('KEY_ALG', 'ed25519')) now keeps the default as the algorithm and is recorded as read from a setting; before, the algorithm was dropped. In scan.yml the release name, the package's file name and SHA-256, and the dependency list's file name and SHA-256 changed; the list holds the same packages at the same versions. Every step, every action pin, the permissions and the inputs are the same, so this asks nothing new of a repository and stays under v1.
+
+Runs signet-cbom 0.1.2. SHA-256 of `.github/workflows/scan.yml`: `81155ae77a0fb43d816d401bdf8d16d47de4e3dadb1bde72a9e08c90b25024df`.
+
 ## v1.0.2 (2026-12-17)
 
 Corrects the changelog entry of v1.0.1. In scan.yml only the release name it carries and prints changed; every step and every pin is the same.
