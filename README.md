@@ -12,6 +12,8 @@ The workflow is [`.github/workflows/scan.yml`](.github/workflows/scan.yml). It i
 4. Keeps that file as a build artifact of the run, named `signet-cbom`.
 5. Uploads that same file to Signet.
 
+The scanner knows Node's and Python's own cryptography, the common token libraries, and a list of libraries whose imported objects are the algorithm (for example `ed25519.sign(...)` from `@noble/curves`). That list is [`LIBRARIES.md`](LIBRARIES.md), with the documentation each entry was read from. A library that is not on it is not seen when it is called directly, and every scan says so in Signet.
+
 ## What it never does
 
 - It never uploads source code. The one file that leaves the runner holds names, paths and line numbers, and no line of code.

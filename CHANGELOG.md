@@ -2,6 +2,12 @@
 
 Every release of the scan, newest first. Each is an immutable tag. `v1` is the one tag that moves: it names the newest release that asks nothing new of a repository that calls it.
 
+## v1.0.4 (2026-12-18)
+
+Runs signet-cbom 0.1.3. The scan now sees a call made directly on a library's own object, for example ed25519.sign(...) from @noble/curves, ml_dsa65.sign(...) from @noble/post-quantum or oqs.Signature("ML-DSA-65"): 12 libraries, listed in LIBRARIES.md with the documentation each entry was read from. A call counts only when the object is imported from the listed package in the same file; a name alone is never a hit, and a library that is not on the list is not seen when it is called directly. A repository that uses one of these libraries may show findings it did not show before; nothing in the repository changed. In scan.yml the release name, the package's file name and SHA-256, and the dependency list's file name and SHA-256 changed; the list holds the same packages at the same versions. Every step, every action pin, the permissions and the inputs are the same, so this asks nothing new of a repository and stays under v1.
+
+Runs signet-cbom 0.1.3. SHA-256 of `.github/workflows/scan.yml`: `7cc4f5d304d9c886f39cdeb9c84a52c36dd1c2bfe7595319be9dbfaf54d45686`.
+
 ## v1.0.3 (2026-12-18)
 
 Runs signet-cbom 0.1.2. A setting with a default written in the code (for example process.env.KEY_ALG || 'ed25519', or os.environ.get('KEY_ALG', 'ed25519')) now keeps the default as the algorithm and is recorded as read from a setting; before, the algorithm was dropped. In scan.yml the release name, the package's file name and SHA-256, and the dependency list's file name and SHA-256 changed; the list holds the same packages at the same versions. Every step, every action pin, the permissions and the inputs are the same, so this asks nothing new of a repository and stays under v1.
